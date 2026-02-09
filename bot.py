@@ -13,7 +13,7 @@ logging.basicConfig(
     level=logging.INFO
 )
 
-BOT_TOKEN = "8515723194:AAF-U7cBFFJZgwjZRGJd13VQ6Q2FYFgh2a4"
+BOT_TOKEN = ("BOT_TOKEN")
 
 attendance_db = {}
 
