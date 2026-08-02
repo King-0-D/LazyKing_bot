@@ -1,3 +1,0 @@
-# Multi-Purpose Telegram Bot
-
-Instructions to deploy on Render...
