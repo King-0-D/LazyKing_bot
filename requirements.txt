@@ -1,0 +1,4 @@
+kurigram
+tgcrypto
+pymupdf
+pillow
